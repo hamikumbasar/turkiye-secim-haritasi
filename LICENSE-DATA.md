@@ -19,7 +19,7 @@ koşuluyla yayımlanır. Mahalle sınırlarının bir kısmı OpenStreetMap'ten 
 
 ## Nasıl atıf yapılır
 
-> Türkiye Seçim Tarihi Atlası (https://hamikumbasae.github.io/turkiye-secim-haritasi/), CC BY-SA 4.0. Asıl kaynaklar: YSK, TÜİK.
+> Türkiye Seçim Tarihi Atlası (https://hamikumbasar.github.io/turkiye-secim-haritasi/), CC BY-SA 4.0. Asıl kaynaklar: YSK, TÜİK.
 > Mahalle sınırları: © OpenStreetMap katkıcıları (ODbL); bir kısmı T.C. Tapu ve Kadastro Genel Müdürlüğü (TKGM), Bursa ve Sakarya büyükşehir belediyeleri.
 > İl/ilçe sınırları: © OpenStreetMap katkıcıları (ODbL); OCHA/HDX COD-AB-TUR (CC BY-IGO).
 

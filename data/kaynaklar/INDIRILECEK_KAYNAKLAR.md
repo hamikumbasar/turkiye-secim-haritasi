@@ -35,7 +35,7 @@ YSK dosyaları dijital metin (arama sonucunda tablo başlığı metin olarak gö
 
 ```sh
 mkdir -p ysk-meclis && cd ysk-meclis
-curl -fsSL https://raw.githubusercontent.com/hamiKumbasae/turkiye-secim-haritasi/main/data/kaynaklar/ysk_meclis_1994_2004_url.txt \
+curl -fsSL https://raw.githubusercontent.com/hamikumbasar/turkiye-secim-haritasi/main/data/kaynaklar/ysk_meclis_1994_2004_url.txt \
   | grep '^https' | xargs -n1 curl -fsSO -A "Mozilla/5.0"
 ```
 

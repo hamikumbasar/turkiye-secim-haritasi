@@ -22,7 +22,7 @@ import urllib.parse
 import urllib.request
 
 API = "https://openresearch-repository.anu.edu.au/server/api"
-UA = {"User-Agent": "turkiye-secim-haritasi (github.com/hamiKumbasae/turkiye-secim-haritasi)"}
+UA = {"User-Agent": "turkiye-secim-haritasi (github.com/hamikumbasar/turkiye-secim-haritasi)"}
 
 
 def al(url, ikili=False, deneme=3):

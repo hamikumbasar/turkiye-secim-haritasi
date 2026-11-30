@@ -8,7 +8,7 @@ spring:
 gecit:
   election-api-url: ${ELECTION_API_URL:http://localhost:8081}
   chatbot-url: ${CHATBOT_URL:http://localhost:8082}
-  izinli-kokenler: ${IZINLI_KOKENLER:https://hamikumbasae.github.io}
+  izinli-kokenler: ${IZINLI_KOKENLER:https://hamikumbasar.github.io}
 
 management:
   endpoints:

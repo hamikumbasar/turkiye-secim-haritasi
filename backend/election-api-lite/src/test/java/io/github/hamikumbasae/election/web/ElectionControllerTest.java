@@ -102,10 +102,10 @@ class ElectionControllerTest {
     @Test
     void corsAllowsTheGithubPagesSite() throws Exception {
         mvc.perform(options("/api/v1/elections")
-                        .header("Origin", "https://hamikumbasae.github.io")
+                        .header("Origin", "https://hamikumbasar.github.io")
                         .header("Access-Control-Request-Method", "GET"))
                 .andExpect(status().isOk())
-                .andExpect(header().string("Access-Control-Allow-Origin", "https://hamikumbasae.github.io"));
+                .andExpect(header().string("Access-Control-Allow-Origin", "https://hamikumbasar.github.io"));
 
         mvc.perform(options("/api/v1/elections")
                         .header("Origin", "https://evil.example")

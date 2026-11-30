@@ -23,7 +23,7 @@ public record SohbetOzellikleri(
         @DefaultValue("10") int dakikadaIstek,
         @DefaultValue("60") int zamanAsimiSaniye,
         URI electionApiUrl,
-        @DefaultValue("https://hamikumbasae.github.io/turkiye-secim-haritasi/") String haritaUrl) {
+        @DefaultValue("https://hamikumbasar.github.io/turkiye-secim-haritasi/") String haritaUrl) {
 
     public boolean anahtarVar() {
         return anthropicApiKey != null && !anthropicApiKey.isBlank();

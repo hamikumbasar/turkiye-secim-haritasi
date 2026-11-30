@@ -13,7 +13,7 @@ import ssl
 import urllib.parse
 import urllib.request
 
-UA = "Mozilla/5.0 (turkiye-secim-haritasi; github.com/hamiKumbasae/turkiye-secim-haritasi)"
+UA = "Mozilla/5.0 (turkiye-secim-haritasi; github.com/hamikumbasar/turkiye-secim-haritasi)"
 CKAN = ["https://acikveri.manisa.bel.tr", "http://acikveri.manisa.bel.tr"]
 SAYFALAR = ["https://tucbskontrol.csb.gov.tr/TUCBSAcikVeri", "https://atlas.gov.tr/"]
 TERIMLER = ["mahalle", "sınır", "idari", "köy"]

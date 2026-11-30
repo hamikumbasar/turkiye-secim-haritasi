@@ -22,7 +22,7 @@ import urllib.parse
 import urllib.request
 
 SUNUCULAR = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
-UA = "turkiye-secim-haritasi (github.com/hamiKumbasae/turkiye-secim-haritasi)"
+UA = "turkiye-secim-haritasi (github.com/hamikumbasar/turkiye-secim-haritasi)"
 YERLER = "village|hamlet|neighbourhood|quarter|suburb|town|city|isolated_dwelling|locality|farm"
 AD_ETIKETLERI = ("name", "name:tr", "old_name", "old_name:tr", "alt_name", "alt_name:tr", "official_name",
                  "loc_name", "short_name", "int_name", "name:ku", "name:diq", "name:hy", "name:el", "name:ar")

@@ -3,7 +3,7 @@
 A read-only REST API over **every Turkish general, local and presidential election and referendum from
 1950 to 2024**: 46 elections, about 640,000 result units (provinces, districts, neighbourhoods, abroad) and
 2.8 million vote rows. It serves the data behind the
-[Türkiye Seçim Haritası](https://hamikumbasae.github.io/turkiye-secim-haritasi/) map: national totals,
+[Türkiye Seçim Haritası](https://hamikumbasar.github.io/turkiye-secim-haritasi/) map: national totals,
 province, district and neighbourhood results, a party's history in one place, top-N rankings, name search
 and neighbourhood boundaries as GeoJSON.
 
@@ -32,7 +32,7 @@ curl -s localhost:8080/api/v1/elections/2023/provinces/34 | jq '.results[0]'
 
 ```mermaid
 flowchart LR
-    client["Browser / map site<br/>(hamikumbasae.github.io)"] -- "HTTPS, CORS" --> api
+    client["Browser / map site<br/>(hamikumbasar.github.io)"] -- "HTTPS, CORS" --> api
 
     subgraph mac["Mac (JVM, ~350 MB RSS)"]
         api["election-api<br/>Spring Boot 3.5"]
@@ -312,7 +312,7 @@ CI (`.github/workflows/election-api-lite.yml`) runs `mvn verify` and builds the 
   comes up and reports the database as DOWN in `/actuator/health` until it is reachable.
 - **Errors as problem details**, validation via Bean Validation on handler parameters (Spring 6.2 method
   validation), and `DataAccessException` mapped to 503 rather than a stack trace.
-- **CORS** allows `GET` from `https://hamikumbasae.github.io` plus local dev origins
+- **CORS** allows `GET` from `https://hamikumbasar.github.io` plus local dev origins
   (`app.cors.allowed-origins` in `application.yml`).
 
 ## Data notes
@@ -338,7 +338,7 @@ export JAVA_HOME="$(brew --prefix openjdk@21)/libexec/openjdk.jdk/Contents/Home"
 java -version   # 21 görünmeli
 
 # 2) Kod
-git clone https://github.com/hamiKumbasae/turkiye-secim-haritasi.git
+git clone https://github.com/hamikumbasar/turkiye-secim-haritasi.git
 cd turkiye-secim-haritasi
 git checkout feature/election-api   # until the PR is merged
 cd backend/election-api-lite

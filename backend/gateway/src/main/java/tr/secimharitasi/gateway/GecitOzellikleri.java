@@ -14,5 +14,5 @@ import org.springframework.boot.context.properties.bind.DefaultValue;
 public record GecitOzellikleri(
         URI electionApiUrl,
         @DefaultValue("http://localhost:8082") URI chatbotUrl,
-        @DefaultValue("https://hamikumbasae.github.io") List<String> izinliKokenler) {
+        @DefaultValue("https://hamikumbasar.github.io") List<String> izinliKokenler) {
 }

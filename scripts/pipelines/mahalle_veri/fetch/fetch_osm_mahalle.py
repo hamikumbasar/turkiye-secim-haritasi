@@ -24,7 +24,7 @@ from shapely.ops import polygonize, unary_union
 from shapely.validation import make_valid
 
 SUNUCULAR = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
-UA = "turkiye-secim-haritasi (github.com/hamiKumbasae/turkiye-secim-haritasi)"
+UA = "turkiye-secim-haritasi (github.com/hamikumbasar/turkiye-secim-haritasi)"
 TOLERANS = 0.0001
 
 SORGU = """[out:json][timeout:900];

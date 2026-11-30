@@ -5,7 +5,7 @@
 1950–2024 arasındaki bütün genel seçim, yerel seçim, referandum ve cumhurbaşkanlığı seçimi sonuçlarını
 il, ilçe ve 2009'dan sonra mahalle düzeyinde gösteren interaktif harita.
 
-**Site:** https://hamikumbasae.github.io/turkiye-secim-haritasi/ · **Açık veri:** [veri.html](https://hamikumbasae.github.io/turkiye-secim-haritasi/veri.html) · **Yöntem:** [yontem.html](https://hamikumbasae.github.io/turkiye-secim-haritasi/yontem.html)
+**Site:** https://hamikumbasar.github.io/turkiye-secim-haritasi/ · **Açık veri:** [veri.html](https://hamikumbasar.github.io/turkiye-secim-haritasi/veri.html) · **Yöntem:** [yontem.html](https://hamikumbasar.github.io/turkiye-secim-haritasi/yontem.html)
 
 > **Durum: tamamlandı.** v1.0 12 Ekim 2026'da kapandı; son bakım 21 Ekim 2026. Yeni bir seçim olduğunda
 > eklenir; bilinçli olarak kapsam dışı bırakılanlar [aşağıda](#kapsam-sınırları).
@@ -33,7 +33,7 @@ payı 2014–2024'te %93–94, 2009–2011'de %87–88. Her seçim, o tarihteki 
 
 ## İnternetsiz kullanım
 
-[Sürümler](https://github.com/hamiKumbasae/turkiye-secim-haritasi/releases) sayfasından
+[Sürümler](https://github.com/hamikumbasar/turkiye-secim-haritasi/releases) sayfasından
 `turkiye-secim-haritasi-tek-dosya.zip`'i indirip `index.html`'e çift tıklayın. Bütün veri dosyanın içinde (~38 MB),
 sunucu gerekmez. Dosya depoda tutulmaz; her sürüme otomatik eklenir. Kendiniz üretmek için:
 `python3 scripts/build.py`.

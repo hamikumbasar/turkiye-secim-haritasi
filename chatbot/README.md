@@ -5,7 +5,7 @@ Ask a question in Turkish, get a short answer with the numbers, **plus the SQL t
 > *"2023 ikinci turda Ümraniye'de Kılıçdaroğlu'nun en yüksek oy oranı aldığı 3 mahalle hangileri?"*
 > → **Finanskent %73,28, Tatlısu %71,61, Site %69,67.** (and the 3-row table, and the query)
 
-It sits on top of the [Türkiye Seçim Haritası](https://hamikumbasae.github.io/turkiye-secim-haritasi/) database:
+It sits on top of the [Türkiye Seçim Haritası](https://hamikumbasar.github.io/turkiye-secim-haritasi/) database:
 46 elections (1950–2024: general, local, presidential, referendums), 81 provinces, ~970 districts, ~46,000
 neighbourhoods, **2.8 million vote rows** in MariaDB on a Raspberry Pi.
 

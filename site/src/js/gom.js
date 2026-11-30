@@ -6,7 +6,7 @@
   // cogu acik zeminli oldugu icin varsayilan acik).
   const GOMULU = document.documentElement.classList.contains('gomulu');
   const GOM_TEMA = GOMULU ? new URLSearchParams(location.hash.slice(1)).get('tema') : null;
-  const YAYIN_ADRESI = 'https://hamikumbasae.github.io/turkiye-secim-haritasi/';
+  const YAYIN_ADRESI = 'https://hamikumbasar.github.io/turkiye-secim-haritasi/';
 
   // Yerelde (file://) acilmis tek dosya surumu gomulemez: kod yayindaki siteyi gosterir.
   function sayfaAdresi(){

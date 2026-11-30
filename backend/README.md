@@ -63,7 +63,7 @@ Her şeyi silmek için (veritabanı dahil): `docker compose down -v`.
 curl -s -X POST localhost:8080/api/sohbet -H 'Content-Type: application/json' \
   -d '{"soru":"1977de İstanbulda CHPnin en yüksek oy aldığı ilçe hangisi?"}' | jq
 # {"cevap": "...", "kaynaklar": [{"arac": "ilce_sonuclari", "sorgu": "/api/secimler/1977/iller/34/ilceler", ...}],
-#  "haritaBaglantisi": "https://hamikumbasae.github.io/turkiye-secim-haritasi/#secim=1977&il=34&mod=parti&parti=CHP", ...}
+#  "haritaBaglantisi": "https://hamikumbasar.github.io/turkiye-secim-haritasi/#secim=1977&il=34&mod=parti&parti=CHP", ...}
 ```
 
 - **Anahtar:** `.env` içinde `ANTHROPIC_API_KEY=...` (console.anthropic.com). Boşsa diğer servisler çalışır,

@@ -1,6 +1,6 @@
 # site/ — Türkiye Seçim Tarihi Atlası ön yüzü
 
-**Canlı site: https://hamikumbasae.github.io/turkiye-secim-haritasi/**
+**Canlı site: https://hamikumbasar.github.io/turkiye-secim-haritasi/**
 
 Sitenin tek ön yüzü burada. Eskiden ayrı bir repoda (`turkiye-secim-atlasi`) duruyordu.
 

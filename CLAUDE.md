@@ -1,9 +1,9 @@
 # Türkiye Seçim Haritası — çalışma notları
 
-Yanıtlar Türkçe, kısa. Site: https://hamikumbasae.github.io/turkiye-secim-haritasi/
+Yanıtlar Türkçe, kısa. Site: https://hamikumbasar.github.io/turkiye-secim-haritasi/
 
 ## Kurallar
-- Commit kimliği: `git -c user.name="Hami Kumbasar" -c user.email="73480079+hamiKumbasae@users.noreply.github.com"`; mesaj sonu `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+- Commit kimliği: `git -c user.name="Hami Kumbasar" -c user.email="73480079+hamikumbasar@users.noreply.github.com"`; mesaj sonu `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 - Depo/dal silme yok (kullanıcı yapar). "Block command line pushes" açılmaz.
 - Tek dosyalık `index.html`/`yontem.html` commit'lenmez (100 MB sınırı); `python3 scripts/build.py` üretir, sürüm yayımlanınca `release-tek-dosya.yml` ekler.
 

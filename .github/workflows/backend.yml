@@ -158,8 +158,8 @@ jobs:
           test "$(curl -s -o /dev/null -w '%{http_code}' -X DELETE "$api/secimler/2023")" = "404"
           # CORS: GitHub Pages ön kontrolü
           curl -s -D - -o /dev/null -X OPTIONS "$api/secimler" \
-            -H "Origin: https://hamikumbasae.github.io" -H "Access-Control-Request-Method: GET" \
-            | tee /dev/stderr | grep -i "access-control-allow-origin: https://hamikumbasae.github.io"
+            -H "Origin: https://hamikumbasar.github.io" -H "Access-Control-Request-Method: GET" \
+            | tee /dev/stderr | grep -i "access-control-allow-origin: https://hamikumbasar.github.io"
           # Chatbot: sayfa gateway üzerinden açılır; CI'da API anahtarı yok, soru 503 döner (model çağrılmaz)
           for i in $(seq 1 30); do
             curl -sf http://localhost:8080/sohbet -o /dev/null && break

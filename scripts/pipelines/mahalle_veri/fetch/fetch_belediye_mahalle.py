@@ -12,7 +12,7 @@ import pathlib
 import sys
 import urllib.request
 
-UA = "Mozilla/5.0 (turkiye-secim-haritasi; github.com/hamiKumbasae/turkiye-secim-haritasi)"
+UA = "Mozilla/5.0 (turkiye-secim-haritasi; github.com/hamikumbasar/turkiye-secim-haritasi)"
 KAYNAKLAR = [
     {"plaka": 16, "portal": "https://acikyesil.bursa.bel.tr", "paket": "mahalle-sinirlari"},
     {"plaka": 54, "portal": "https://veri.sakarya.bel.tr", "paket": "67faf6a1-18d6-440c-89ed-7c5374edf70e"},

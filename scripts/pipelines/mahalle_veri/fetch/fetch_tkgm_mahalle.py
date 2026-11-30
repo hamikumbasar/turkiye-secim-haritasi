@@ -29,7 +29,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from common.turkish_text import fold  # noqa: E402
 
 BASE = "https://cbsapi.tkgm.gov.tr/megsiswebapi.v3/api/idariYapi"
-UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (turkiye-secim-haritasi; github.com/hamiKumbasae)"
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (turkiye-secim-haritasi; github.com/hamikumbasar)"
 TOLERANS = 0.0001
 
 

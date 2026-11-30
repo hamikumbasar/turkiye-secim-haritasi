@@ -15,7 +15,7 @@ import reactor.core.publisher.Mono;
 /** CorsFiltresi tek başına (gateway ve sunucu yok). */
 class CorsFiltresiTest {
 
-    private static final String PAGES = "https://hamikumbasae.github.io";
+    private static final String PAGES = "https://hamikumbasar.github.io";
     private final CorsFiltresi filtre = new CorsFiltresi(List.of(PAGES));
     private final AtomicBoolean zincirCagrildi = new AtomicBoolean();
     private final WebFilterChain zincir = ex -> {

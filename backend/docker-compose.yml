@@ -95,7 +95,7 @@ services:
     environment:
       ELECTION_API_URL: http://election-api:8081
       CHATBOT_URL: http://chatbot:8082
-      IZINLI_KOKENLER: ${IZINLI_KOKENLER:-https://hamikumbasae.github.io}
+      IZINLI_KOKENLER: ${IZINLI_KOKENLER:-https://hamikumbasar.github.io}
     ports:
       - "${GATEWAY_PORT:-8080}:8080"
     depends_on:

@@ -27,7 +27,7 @@ from kompakt import yayin_nesnesi
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KAPSAM = ROOT / "docs" / "rapor" / "kapsam_tablosu.csv"
-YAYIN = "https://hamikumbasae.github.io/turkiye-secim-haritasi/"
+YAYIN = "https://hamikumbasar.github.io/turkiye-secim-haritasi/"
 
 TURLER = [("genel", "Genel seçimler"), ("yerel", "Yerel seçimler"),
           ("referandum", "Referandumlar"), ("cumhurbaskanligi", "Cumhurbaşkanlığı seçimleri")]
@@ -309,7 +309,7 @@ SAYFA = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Açık Veri · Türkiye Seçim Tarihi Atlası</title>
 <meta name="description" content="1950–2024 Türkiye genel, yerel, referandum ve cumhurbaşkanlığı seçim sonuçları: il, ilçe ve mahalle düzeyinde CSV ve JSON, CC BY-SA 4.0.">
-<link rel="canonical" href="https://hamikumbasae.github.io/turkiye-secim-haritasi/veri.html">
+<link rel="canonical" href="https://hamikumbasar.github.io/turkiye-secim-haritasi/veri.html">
 <meta name="theme-color" content="#f6f4ef">
 <!-- paylasim onizlemesi (WhatsApp, X, Facebook, LinkedIn...): gorsel site/onizleme.png, site/build.py kopyalar -->
 <meta property="og:type" content="website">
@@ -317,15 +317,15 @@ SAYFA = """<!DOCTYPE html>
 <meta property="og:locale" content="tr_TR">
 <meta property="og:title" content="Açık veri · Türkiye Seçim Tarihi Atlası">
 <meta property="og:description" content="1950–2024 Türkiye genel, yerel, referandum ve cumhurbaşkanlığı seçim sonuçları: il, ilçe ve mahalle düzeyinde CSV ve JSON, CC BY-SA 4.0.">
-<meta property="og:url" content="https://hamikumbasae.github.io/turkiye-secim-haritasi/veri.html">
-<meta property="og:image" content="https://hamikumbasae.github.io/turkiye-secim-haritasi/onizleme.png">
+<meta property="og:url" content="https://hamikumbasar.github.io/turkiye-secim-haritasi/veri.html">
+<meta property="og:image" content="https://hamikumbasar.github.io/turkiye-secim-haritasi/onizleme.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Türkiye haritası: 2023 genel seçiminde illere göre birinci parti; yanında Türkiye Seçim Tarihi Atlası yazısı">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Açık veri · Türkiye Seçim Tarihi Atlası">
 <meta name="twitter:description" content="1950–2024 Türkiye genel, yerel, referandum ve cumhurbaşkanlığı seçim sonuçları: il, ilçe ve mahalle düzeyinde CSV ve JSON, CC BY-SA 4.0.">
-<meta name="twitter:image" content="https://hamikumbasae.github.io/turkiye-secim-haritasi/onizleme.png">
+<meta name="twitter:image" content="https://hamikumbasar.github.io/turkiye-secim-haritasi/onizleme.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -385,14 +385,14 @@ SAYFA = """<!DOCTYPE html>
       <p>Veri <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr" rel="license">CC BY-SA 4.0</a> ile
       açıktır: kaynak gösterilerek ve aynı lisansla paylaşılarak her amaçla kullanılabilir. Mahalle sınırları
       OpenStreetMap'ten türetilmiştir (ODbL, © OpenStreetMap katkıcıları); bir kısmı TKGM'den alınmıştır ve bu açık lisansların dışındadır (CSV'lerde geometri yoktur). Kod MIT lisanslıdır.</p>
-      <p><b>Atıf:</b> Türkiye Seçim Tarihi Atlası, <a href="https://hamikumbasae.github.io/turkiye-secim-haritasi/">hamikumbasae.github.io/turkiye-secim-haritasi</a> (YSK, TÜİK/DİE ve diğer kaynaklardan derlenmiştir).</p>
+      <p><b>Atıf:</b> Türkiye Seçim Tarihi Atlası, <a href="https://hamikumbasar.github.io/turkiye-secim-haritasi/">hamikumbasar.github.io/turkiye-secim-haritasi</a> (YSK, TÜİK/DİE ve diğer kaynaklardan derlenmiştir).</p>
     </div>
     <div class="kutu">
       <h3>Toplu indirme</h3>
       <a class="buyuk-indir" href="veri/tum-secimler-csv.zip" download>Tüm seçimler, CSV (zip)</a> <span class="boyut">__ZIP_BOYUT__</span>
       <p>İl, ilçe ve meclis CSV'lerinin hepsi; mahalle dosyaları büyük olduğu için ayrı. Dosya özetleri:
       <a href="veri/SHA256SUMS.txt">SHA256SUMS.txt</a>. Ham kaynaklar, işleme betikleri ve her verinin kökeni
-      <a href="https://github.com/hamiKumbasae/turkiye-secim-haritasi">GitHub deposunda</a>.</p>
+      <a href="https://github.com/hamikumbasar/turkiye-secim-haritasi">GitHub deposunda</a>.</p>
     </div>
   </div>
   <div class="kutu">

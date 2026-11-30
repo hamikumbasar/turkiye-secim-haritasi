@@ -7,9 +7,9 @@ local elections, presidential elections and referendums, at province and distric
 neighbourhood level from 2009 onwards. Each election is drawn with the province and district
 boundaries that existed on its own date.
 
-**Live demo:** https://hamikumbasae.github.io/turkiye-secim-haritasi/
-| **Open data:** [veri.html](https://hamikumbasae.github.io/turkiye-secim-haritasi/veri.html)
-| **Methodology (Turkish):** [yontem.html](https://hamikumbasae.github.io/turkiye-secim-haritasi/yontem.html)
+**Live demo:** https://hamikumbasar.github.io/turkiye-secim-haritasi/
+| **Open data:** [veri.html](https://hamikumbasar.github.io/turkiye-secim-haritasi/veri.html)
+| **Methodology (Turkish):** [yontem.html](https://hamikumbasar.github.io/turkiye-secim-haritasi/yontem.html)
 
 ![2023 general election, winning party by province](docs/img/map-2023.jpg)
 
@@ -188,4 +188,4 @@ New elections are added when they happen (next scheduled: 2028 general, 2029 loc
 
 ## Author
 
-Hami Kumbasar, computer engineer, Istanbul. [github.com/hamiKumbasae](https://github.com/hamiKumbasae)
+Hami Kumbasar, computer engineer, Istanbul. [github.com/hamikumbasar](https://github.com/hamikumbasar)

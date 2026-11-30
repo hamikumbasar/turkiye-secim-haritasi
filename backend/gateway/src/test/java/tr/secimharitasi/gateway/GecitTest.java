@@ -69,7 +69,7 @@ class GecitTest {
 
     @Test
     void ozelliklerBaglanir() {
-        assertThat(ozellikler.izinliKokenler()).containsExactly("https://hamikumbasae.github.io");
+        assertThat(ozellikler.izinliKokenler()).containsExactly("https://hamikumbasar.github.io");
         assertThat(ozellikler.electionApiUrl().getPort()).isEqualTo(sahteApi.getAddress().getPort());
     }
 
@@ -115,7 +115,7 @@ class GecitTest {
     @Test
     void sohbetBaskaSitedenCagrilamaz() {
         web.options().uri("/api/sohbet")
-                .header(HttpHeaders.ORIGIN, "https://hamikumbasae.github.io")
+                .header(HttpHeaders.ORIGIN, "https://hamikumbasar.github.io")
                 .header(HttpHeaders.ACCESS_CONTROL_REQUEST_METHOD, HttpMethod.POST.name())
                 .exchange()
                 .expectStatus().isForbidden();
@@ -124,11 +124,11 @@ class GecitTest {
     @Test
     void githubPagesIcinCors() {
         web.options().uri("/api/secimler")
-                .header(HttpHeaders.ORIGIN, "https://hamikumbasae.github.io")
+                .header(HttpHeaders.ORIGIN, "https://hamikumbasar.github.io")
                 .header(HttpHeaders.ACCESS_CONTROL_REQUEST_METHOD, HttpMethod.GET.name())
                 .exchange()
                 .expectStatus().isOk()
-                .expectHeader().valueEquals(HttpHeaders.ACCESS_CONTROL_ALLOW_ORIGIN, "https://hamikumbasae.github.io");
+                .expectHeader().valueEquals(HttpHeaders.ACCESS_CONTROL_ALLOW_ORIGIN, "https://hamikumbasar.github.io");
         web.options().uri("/api/secimler")
                 .header(HttpHeaders.ORIGIN, "https://baska-site.example")
                 .header(HttpHeaders.ACCESS_CONTROL_REQUEST_METHOD, HttpMethod.GET.name())
@@ -136,10 +136,10 @@ class GecitTest {
                 .expectStatus().isForbidden();
         // Asıl GET isteği: arka servisten gelen yanıtta CORS başlığı
         web.get().uri("/api/secimler")
-                .header(HttpHeaders.ORIGIN, "https://hamikumbasae.github.io")
+                .header(HttpHeaders.ORIGIN, "https://hamikumbasar.github.io")
                 .exchange()
                 .expectStatus().isOk()
-                .expectHeader().valueEquals(HttpHeaders.ACCESS_CONTROL_ALLOW_ORIGIN, "https://hamikumbasae.github.io")
+                .expectHeader().valueEquals(HttpHeaders.ACCESS_CONTROL_ALLOW_ORIGIN, "https://hamikumbasar.github.io")
                 .expectHeader().valueEquals("X-Kaynak-Servis", "election-api");
     }
 

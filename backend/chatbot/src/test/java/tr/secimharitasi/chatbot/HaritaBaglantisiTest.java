@@ -7,7 +7,7 @@ import tr.secimharitasi.chatbot.arac.HaritaBaglantisi;
 
 class HaritaBaglantisiTest {
 
-    static final String KOK = "https://hamikumbasae.github.io/turkiye-secim-haritasi/";
+    static final String KOK = "https://hamikumbasar.github.io/turkiye-secim-haritasi/";
 
     @Test
     void genelSecimIlVeParti() {
